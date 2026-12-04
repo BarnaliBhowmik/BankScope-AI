@@ -1,22 +1,40 @@
+
 # Virtual environment
 .venv/
+venv/
 
 # Python
 __pycache__/
 *.py[cod]
+*.egg-info/
+.pytest_cache/
 
 # Jupyter
 .ipynb_checkpoints/
 
-# Raw and processed datasets
+# Raw datasets (too large for GitHub)
 data/raw/
+
+# Generated processed datasets
 data/processed/
 
-# Model artifacts
-models/
+# Trained model artifacts
+models/*
+
+# Keep model directory structure
+!models/.gitkeep
 
 # Environment variables
 .env
+.env.*
 
 # Logs
 *.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
